@@ -1,0 +1,115 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name ReachloopSDK
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
+import Foundation
+import Swift
+import UIKit
+import UserNotifications
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+extension ReachloopSDK::Reachloop {
+  @discardableResult
+  public static func handleNotificationResponse(_ response: UserNotifications::UNNotificationResponse) -> Swift::Bool
+}
+extension ReachloopSDK::Reachloop {
+  public static func requestPushPermission(options: UserNotifications::UNAuthorizationOptions = [.alert, .badge, .sound], completion: ((Swift::Bool) -> Swift::Void)? = nil)
+}
+public enum Reachloop {
+  public static let notificationOpenedEvent: Swift::String
+  public static let appOpenedEvent: Swift::String
+  public static func start(sdkKey: Swift::String, options: ReachloopSDK::ReachloopOptions = ReachloopOptions())
+  public static func start(sdkKey: Swift::String, serverURL: Foundation::URL, options: ReachloopSDK::ReachloopOptions = ReachloopOptions())
+  public static func identify(userId: Swift::String, attributes: [Swift::String : ReachloopSDK::ReachloopValue] = [:])
+  public static func logout()
+  public static func track(_ event: Swift::String, properties: [Swift::String : ReachloopSDK::ReachloopValue] = [:])
+  public static func setAttributes(_ attributes: [Swift::String : ReachloopSDK::ReachloopValue])
+  public static func setAttribute(_ name: Swift::String, to value: ReachloopSDK::ReachloopValue)
+  public static func removeAttributes(_ names: [Swift::String])
+  public static func setPushToken(_ deviceToken: Foundation::Data)
+  @discardableResult
+  public static func notificationOpened(userInfo: [Swift::AnyHashable : Any]) -> Swift::Bool
+  public static func isReachloopNotification(userInfo: [Swift::AnyHashable : Any]) -> Swift::Bool
+  public static func deepLink(userInfo: [Swift::AnyHashable : Any]) -> Foundation::URL?
+  public static func flush()
+  public static var installId: Swift::String? {
+    get
+  }
+  public static var userId: Swift::String? {
+    get
+  }
+}
+public enum ReachloopLogLevel : Swift::Int, Swift::Sendable {
+  case off
+  case error
+  case info
+  case debug
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+public enum ReachloopPushEnvironment : Swift::String, Swift::Sendable {
+  case sandbox
+  case production
+  public init?(rawValue: Swift::String)
+  public typealias RawValue = Swift::String
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public struct ReachloopOptions : Swift::Sendable {
+  public static let defaultServerURL: Foundation::URL
+  public var logLevel: ReachloopSDK::ReachloopLogLevel
+  public var serverURL: Foundation::URL
+  public var pushEnvironment: ReachloopSDK::ReachloopPushEnvironment?
+  public var registerForPushAtStart: Swift::Bool
+  public var trackAppOpened: Swift::Bool
+  public var opensDeepLinks: Swift::Bool
+  public var flushAt: Swift::Int
+  public var flushInterval: Swift::Double
+  public init()
+}
+public enum ReachloopValue : Swift::Equatable, Swift::Sendable {
+  case string(Swift::String)
+  case int(Swift::Int)
+  case double(Swift::Double)
+  case bool(Swift::Bool)
+  case stringList([Swift::String])
+  public static func == (a: ReachloopSDK::ReachloopValue, b: ReachloopSDK::ReachloopValue) -> Swift::Bool
+}
+extension ReachloopSDK::ReachloopValue : Swift::ExpressibleByStringLiteral, Swift::ExpressibleByStringInterpolation {
+  public init(stringLiteral value: Swift::String)
+  public typealias ExtendedGraphemeClusterLiteralType = Swift::String
+  public typealias StringInterpolation = Swift::DefaultStringInterpolation
+  public typealias StringLiteralType = Swift::String
+  public typealias UnicodeScalarLiteralType = Swift::String
+}
+extension ReachloopSDK::ReachloopValue : Swift::ExpressibleByIntegerLiteral {
+  public init(integerLiteral value: Swift::Int)
+  public typealias IntegerLiteralType = Swift::Int
+}
+extension ReachloopSDK::ReachloopValue : Swift::ExpressibleByFloatLiteral {
+  public init(floatLiteral value: Swift::Double)
+  public typealias FloatLiteralType = Swift::Double
+}
+extension ReachloopSDK::ReachloopValue : Swift::ExpressibleByBooleanLiteral {
+  public init(booleanLiteral value: Swift::Bool)
+  public typealias BooleanLiteralType = Swift::Bool
+}
+extension ReachloopSDK::ReachloopValue : Swift::ExpressibleByArrayLiteral {
+  public init(arrayLiteral elements: Swift::String...)
+  public typealias ArrayLiteralElement = Swift::String
+}
+extension ReachloopSDK::ReachloopValue : Swift::Codable {
+  public init(from decoder: any Swift::Decoder) throws
+  public func encode(to encoder: any Swift::Encoder) throws
+}
+extension ReachloopSDK::ReachloopLogLevel : Swift::Equatable {}
+extension ReachloopSDK::ReachloopLogLevel : Swift::Hashable {}
+extension ReachloopSDK::ReachloopLogLevel : Swift::RawRepresentable {}
+extension ReachloopSDK::ReachloopPushEnvironment : Swift::Equatable {}
+extension ReachloopSDK::ReachloopPushEnvironment : Swift::Hashable {}
+extension ReachloopSDK::ReachloopPushEnvironment : Swift::RawRepresentable {}

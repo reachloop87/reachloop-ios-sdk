@@ -1,0 +1,3279 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "ReachloopSDK",
+    "printedName": "ReachloopSDK",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ReachloopSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ReachloopSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ReachloopSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UserNotifications",
+        "printedName": "UserNotifications",
+        "declKind": "Import",
+        "moduleName": "ReachloopSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ReachloopSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ReachloopSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Reachloop",
+        "printedName": "Reachloop",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "notificationOpenedEvent",
+            "printedName": "notificationOpenedEvent",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A0O23notificationOpenedEventSSvpZ",
+            "mangledName": "$s12ReachloopSDK0A0O23notificationOpenedEventSSvpZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A0O23notificationOpenedEventSSvgZ",
+                "mangledName": "$s12ReachloopSDK0A0O23notificationOpenedEventSSvgZ",
+                "moduleName": "ReachloopSDK",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "appOpenedEvent",
+            "printedName": "appOpenedEvent",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A0O14appOpenedEventSSvpZ",
+            "mangledName": "$s12ReachloopSDK0A0O14appOpenedEventSSvpZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A0O14appOpenedEventSSvgZ",
+                "mangledName": "$s12ReachloopSDK0A0O14appOpenedEventSSvgZ",
+                "moduleName": "ReachloopSDK",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "start",
+            "printedName": "start(sdkKey:options:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ReachloopOptions",
+                "printedName": "ReachloopSDK.ReachloopOptions",
+                "hasDefaultArg": true,
+                "usr": "s:12ReachloopSDK0A7OptionsV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O5start6sdkKey7optionsySS_AA0A7OptionsVtFZ",
+            "mangledName": "$s12ReachloopSDK0A0O5start6sdkKey7optionsySS_AA0A7OptionsVtFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "start",
+            "printedName": "start(sdkKey:serverURL:options:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ReachloopOptions",
+                "printedName": "ReachloopSDK.ReachloopOptions",
+                "hasDefaultArg": true,
+                "usr": "s:12ReachloopSDK0A7OptionsV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O5start6sdkKey9serverURL7optionsySS_10Foundation0G0VAA0A7OptionsVtFZ",
+            "mangledName": "$s12ReachloopSDK0A0O5start6sdkKey9serverURL7optionsySS_10Foundation0G0VAA0A7OptionsVtFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "identify",
+            "printedName": "identify(userId:attributes:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : ReachloopSDK.ReachloopValue]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReachloopValue",
+                    "printedName": "ReachloopSDK.ReachloopValue",
+                    "usr": "s:12ReachloopSDK0A5ValueO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O8identify6userId10attributesySS_SDySSAA0A5ValueOGtFZ",
+            "mangledName": "$s12ReachloopSDK0A0O8identify6userId10attributesySS_SDySSAA0A5ValueOGtFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "logout",
+            "printedName": "logout()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O6logoutyyFZ",
+            "mangledName": "$s12ReachloopSDK0A0O6logoutyyFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "track",
+            "printedName": "track(_:properties:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : ReachloopSDK.ReachloopValue]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReachloopValue",
+                    "printedName": "ReachloopSDK.ReachloopValue",
+                    "usr": "s:12ReachloopSDK0A5ValueO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O5track_10propertiesySS_SDySSAA0A5ValueOGtFZ",
+            "mangledName": "$s12ReachloopSDK0A0O5track_10propertiesySS_SDySSAA0A5ValueOGtFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setAttributes",
+            "printedName": "setAttributes(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : ReachloopSDK.ReachloopValue]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReachloopValue",
+                    "printedName": "ReachloopSDK.ReachloopValue",
+                    "usr": "s:12ReachloopSDK0A5ValueO"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O13setAttributesyySDySSAA0A5ValueOGFZ",
+            "mangledName": "$s12ReachloopSDK0A0O13setAttributesyySDySSAA0A5ValueOGFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setAttribute",
+            "printedName": "setAttribute(_:to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ReachloopValue",
+                "printedName": "ReachloopSDK.ReachloopValue",
+                "usr": "s:12ReachloopSDK0A5ValueO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O12setAttribute_2toySS_AA0A5ValueOtFZ",
+            "mangledName": "$s12ReachloopSDK0A0O12setAttribute_2toySS_AA0A5ValueOtFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "removeAttributes",
+            "printedName": "removeAttributes(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O16removeAttributesyySaySSGFZ",
+            "mangledName": "$s12ReachloopSDK0A0O16removeAttributesyySaySSGFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setPushToken",
+            "printedName": "setPushToken(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O12setPushTokenyy10Foundation4DataVFZ",
+            "mangledName": "$s12ReachloopSDK0A0O12setPushTokenyy10Foundation4DataVFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "notificationOpened",
+            "printedName": "notificationOpened(userInfo:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.AnyHashable : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AnyHashable",
+                    "printedName": "Swift.AnyHashable",
+                    "usr": "s:s11AnyHashableV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O18notificationOpened8userInfoSbSDys11AnyHashableVypG_tFZ",
+            "mangledName": "$s12ReachloopSDK0A0O18notificationOpened8userInfoSbSDys11AnyHashableVypG_tFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "isReachloopNotification",
+            "printedName": "isReachloopNotification(userInfo:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.AnyHashable : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AnyHashable",
+                    "printedName": "Swift.AnyHashable",
+                    "usr": "s:s11AnyHashableV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O02isA12Notification8userInfoSbSDys11AnyHashableVypG_tFZ",
+            "mangledName": "$s12ReachloopSDK0A0O02isA12Notification8userInfoSbSDys11AnyHashableVypG_tFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "deepLink",
+            "printedName": "deepLink(userInfo:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.AnyHashable : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AnyHashable",
+                    "printedName": "Swift.AnyHashable",
+                    "usr": "s:s11AnyHashableV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O8deepLink8userInfo10Foundation3URLVSgSDys11AnyHashableVypG_tFZ",
+            "mangledName": "$s12ReachloopSDK0A0O8deepLink8userInfo10Foundation3URLVSgSDys11AnyHashableVypG_tFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "flush",
+            "printedName": "flush()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O5flushyyFZ",
+            "mangledName": "$s12ReachloopSDK0A0O5flushyyFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "installId",
+            "printedName": "installId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A0O9installIdSSSgvpZ",
+            "mangledName": "$s12ReachloopSDK0A0O9installIdSSSgvpZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A0O9installIdSSSgvgZ",
+                "mangledName": "$s12ReachloopSDK0A0O9installIdSSSgvgZ",
+                "moduleName": "ReachloopSDK",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "userId",
+            "printedName": "userId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A0O6userIdSSSgvpZ",
+            "mangledName": "$s12ReachloopSDK0A0O6userIdSSSgvpZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A0O6userIdSSSgvgZ",
+                "mangledName": "$s12ReachloopSDK0A0O6userIdSSSgvgZ",
+                "moduleName": "ReachloopSDK",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "handleNotificationResponse",
+            "printedName": "handleNotificationResponse(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UNNotificationResponse",
+                "printedName": "UserNotifications.UNNotificationResponse",
+                "usr": "c:objc(cs)UNNotificationResponse"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O26handleNotificationResponseySbSo014UNNotificationE0CFZ",
+            "mangledName": "$s12ReachloopSDK0A0O26handleNotificationResponseySbSo014UNNotificationE0CFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "requestPushPermission",
+            "printedName": "requestPushPermission(options:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UNAuthorizationOptions",
+                "printedName": "UserNotifications.UNAuthorizationOptions",
+                "hasDefaultArg": true,
+                "usr": "c:@E@UNAuthorizationOptions"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((Swift.Bool) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Bool) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A0O21requestPushPermission7options10completionySo22UNAuthorizationOptionsV_ySbcSgtFZ",
+            "mangledName": "$s12ReachloopSDK0A0O21requestPushPermission7options10completionySo22UNAuthorizationOptionsV_ySbcSgtFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:12ReachloopSDK0A0O",
+        "mangledName": "$s12ReachloopSDK0A0O",
+        "moduleName": "ReachloopSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ReachloopSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ReachloopLogLevel",
+        "printedName": "ReachloopLogLevel",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "off",
+            "printedName": "off",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ReachloopSDK.ReachloopLogLevel.Type) -> ReachloopSDK.ReachloopLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReachloopLogLevel",
+                    "printedName": "ReachloopSDK.ReachloopLogLevel",
+                    "usr": "s:12ReachloopSDK0A8LogLevelO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ReachloopSDK.ReachloopLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopLogLevel",
+                        "printedName": "ReachloopSDK.ReachloopLogLevel",
+                        "usr": "s:12ReachloopSDK0A8LogLevelO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12ReachloopSDK0A8LogLevelO3offyA2CmF",
+            "mangledName": "$s12ReachloopSDK0A8LogLevelO3offyA2CmF",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "error",
+            "printedName": "error",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ReachloopSDK.ReachloopLogLevel.Type) -> ReachloopSDK.ReachloopLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReachloopLogLevel",
+                    "printedName": "ReachloopSDK.ReachloopLogLevel",
+                    "usr": "s:12ReachloopSDK0A8LogLevelO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ReachloopSDK.ReachloopLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopLogLevel",
+                        "printedName": "ReachloopSDK.ReachloopLogLevel",
+                        "usr": "s:12ReachloopSDK0A8LogLevelO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12ReachloopSDK0A8LogLevelO5erroryA2CmF",
+            "mangledName": "$s12ReachloopSDK0A8LogLevelO5erroryA2CmF",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "info",
+            "printedName": "info",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ReachloopSDK.ReachloopLogLevel.Type) -> ReachloopSDK.ReachloopLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReachloopLogLevel",
+                    "printedName": "ReachloopSDK.ReachloopLogLevel",
+                    "usr": "s:12ReachloopSDK0A8LogLevelO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ReachloopSDK.ReachloopLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopLogLevel",
+                        "printedName": "ReachloopSDK.ReachloopLogLevel",
+                        "usr": "s:12ReachloopSDK0A8LogLevelO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12ReachloopSDK0A8LogLevelO4infoyA2CmF",
+            "mangledName": "$s12ReachloopSDK0A8LogLevelO4infoyA2CmF",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "debug",
+            "printedName": "debug",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ReachloopSDK.ReachloopLogLevel.Type) -> ReachloopSDK.ReachloopLogLevel",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReachloopLogLevel",
+                    "printedName": "ReachloopSDK.ReachloopLogLevel",
+                    "usr": "s:12ReachloopSDK0A8LogLevelO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ReachloopSDK.ReachloopLogLevel.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopLogLevel",
+                        "printedName": "ReachloopSDK.ReachloopLogLevel",
+                        "usr": "s:12ReachloopSDK0A8LogLevelO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12ReachloopSDK0A8LogLevelO5debugyA2CmF",
+            "mangledName": "$s12ReachloopSDK0A8LogLevelO5debugyA2CmF",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "ReachloopSDK.ReachloopLogLevel?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReachloopLogLevel",
+                    "printedName": "ReachloopSDK.ReachloopLogLevel",
+                    "usr": "s:12ReachloopSDK0A8LogLevelO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12ReachloopSDK0A8LogLevelO8rawValueACSgSi_tcfc",
+            "mangledName": "$s12ReachloopSDK0A8LogLevelO8rawValueACSgSi_tcfc",
+            "moduleName": "ReachloopSDK",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A8LogLevelO8rawValueSivp",
+            "mangledName": "$s12ReachloopSDK0A8LogLevelO8rawValueSivp",
+            "moduleName": "ReachloopSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A8LogLevelO8rawValueSivg",
+                "mangledName": "$s12ReachloopSDK0A8LogLevelO8rawValueSivg",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:12ReachloopSDK0A8LogLevelO",
+        "mangledName": "$s12ReachloopSDK0A8LogLevelO",
+        "moduleName": "ReachloopSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ReachloopPushEnvironment",
+        "printedName": "ReachloopPushEnvironment",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "sandbox",
+            "printedName": "sandbox",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ReachloopSDK.ReachloopPushEnvironment.Type) -> ReachloopSDK.ReachloopPushEnvironment",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReachloopPushEnvironment",
+                    "printedName": "ReachloopSDK.ReachloopPushEnvironment",
+                    "usr": "s:12ReachloopSDK0A15PushEnvironmentO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ReachloopSDK.ReachloopPushEnvironment.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopPushEnvironment",
+                        "printedName": "ReachloopSDK.ReachloopPushEnvironment",
+                        "usr": "s:12ReachloopSDK0A15PushEnvironmentO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12ReachloopSDK0A15PushEnvironmentO7sandboxyA2CmF",
+            "mangledName": "$s12ReachloopSDK0A15PushEnvironmentO7sandboxyA2CmF",
+            "moduleName": "ReachloopSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "production",
+            "printedName": "production",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ReachloopSDK.ReachloopPushEnvironment.Type) -> ReachloopSDK.ReachloopPushEnvironment",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReachloopPushEnvironment",
+                    "printedName": "ReachloopSDK.ReachloopPushEnvironment",
+                    "usr": "s:12ReachloopSDK0A15PushEnvironmentO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ReachloopSDK.ReachloopPushEnvironment.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopPushEnvironment",
+                        "printedName": "ReachloopSDK.ReachloopPushEnvironment",
+                        "usr": "s:12ReachloopSDK0A15PushEnvironmentO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12ReachloopSDK0A15PushEnvironmentO10productionyA2CmF",
+            "mangledName": "$s12ReachloopSDK0A15PushEnvironmentO10productionyA2CmF",
+            "moduleName": "ReachloopSDK"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "ReachloopSDK.ReachloopPushEnvironment?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReachloopPushEnvironment",
+                    "printedName": "ReachloopSDK.ReachloopPushEnvironment",
+                    "usr": "s:12ReachloopSDK0A15PushEnvironmentO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12ReachloopSDK0A15PushEnvironmentO8rawValueACSgSS_tcfc",
+            "mangledName": "$s12ReachloopSDK0A15PushEnvironmentO8rawValueACSgSS_tcfc",
+            "moduleName": "ReachloopSDK",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A15PushEnvironmentO8rawValueSSvp",
+            "mangledName": "$s12ReachloopSDK0A15PushEnvironmentO8rawValueSSvp",
+            "moduleName": "ReachloopSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A15PushEnvironmentO8rawValueSSvg",
+                "mangledName": "$s12ReachloopSDK0A15PushEnvironmentO8rawValueSSvg",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:12ReachloopSDK0A15PushEnvironmentO",
+        "mangledName": "$s12ReachloopSDK0A15PushEnvironmentO",
+        "moduleName": "ReachloopSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ReachloopOptions",
+        "printedName": "ReachloopOptions",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "defaultServerURL",
+            "printedName": "defaultServerURL",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A7OptionsV16defaultServerURL10Foundation0F0VvpZ",
+            "mangledName": "$s12ReachloopSDK0A7OptionsV16defaultServerURL10Foundation0F0VvpZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV16defaultServerURL10Foundation0F0VvgZ",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV16defaultServerURL10Foundation0F0VvgZ",
+                "moduleName": "ReachloopSDK",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "logLevel",
+            "printedName": "logLevel",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ReachloopLogLevel",
+                "printedName": "ReachloopSDK.ReachloopLogLevel",
+                "usr": "s:12ReachloopSDK0A8LogLevelO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A7OptionsV8logLevelAA0a3LogE0Ovp",
+            "mangledName": "$s12ReachloopSDK0A7OptionsV8logLevelAA0a3LogE0Ovp",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReachloopLogLevel",
+                    "printedName": "ReachloopSDK.ReachloopLogLevel",
+                    "usr": "s:12ReachloopSDK0A8LogLevelO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV8logLevelAA0a3LogE0Ovg",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV8logLevelAA0a3LogE0Ovg",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReachloopLogLevel",
+                    "printedName": "ReachloopSDK.ReachloopLogLevel",
+                    "usr": "s:12ReachloopSDK0A8LogLevelO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV8logLevelAA0a3LogE0Ovs",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV8logLevelAA0a3LogE0Ovs",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV8logLevelAA0a3LogE0OvM",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV8logLevelAA0a3LogE0OvM",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "serverURL",
+            "printedName": "serverURL",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A7OptionsV9serverURL10Foundation0E0Vvp",
+            "mangledName": "$s12ReachloopSDK0A7OptionsV9serverURL10Foundation0E0Vvp",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV9serverURL10Foundation0E0Vvg",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV9serverURL10Foundation0E0Vvg",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV9serverURL10Foundation0E0Vvs",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV9serverURL10Foundation0E0Vvs",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV9serverURL10Foundation0E0VvM",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV9serverURL10Foundation0E0VvM",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "pushEnvironment",
+            "printedName": "pushEnvironment",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "ReachloopSDK.ReachloopPushEnvironment?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ReachloopPushEnvironment",
+                    "printedName": "ReachloopSDK.ReachloopPushEnvironment",
+                    "usr": "s:12ReachloopSDK0A15PushEnvironmentO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A7OptionsV15pushEnvironmentAA0a4PushE0OSgvp",
+            "mangledName": "$s12ReachloopSDK0A7OptionsV15pushEnvironmentAA0a4PushE0OSgvp",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "ReachloopSDK.ReachloopPushEnvironment?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopPushEnvironment",
+                        "printedName": "ReachloopSDK.ReachloopPushEnvironment",
+                        "usr": "s:12ReachloopSDK0A15PushEnvironmentO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV15pushEnvironmentAA0a4PushE0OSgvg",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV15pushEnvironmentAA0a4PushE0OSgvg",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "ReachloopSDK.ReachloopPushEnvironment?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopPushEnvironment",
+                        "printedName": "ReachloopSDK.ReachloopPushEnvironment",
+                        "usr": "s:12ReachloopSDK0A15PushEnvironmentO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV15pushEnvironmentAA0a4PushE0OSgvs",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV15pushEnvironmentAA0a4PushE0OSgvs",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV15pushEnvironmentAA0a4PushE0OSgvM",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV15pushEnvironmentAA0a4PushE0OSgvM",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "registerForPushAtStart",
+            "printedName": "registerForPushAtStart",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A7OptionsV22registerForPushAtStartSbvp",
+            "mangledName": "$s12ReachloopSDK0A7OptionsV22registerForPushAtStartSbvp",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV22registerForPushAtStartSbvg",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV22registerForPushAtStartSbvg",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV22registerForPushAtStartSbvs",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV22registerForPushAtStartSbvs",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV22registerForPushAtStartSbvM",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV22registerForPushAtStartSbvM",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "trackAppOpened",
+            "printedName": "trackAppOpened",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A7OptionsV14trackAppOpenedSbvp",
+            "mangledName": "$s12ReachloopSDK0A7OptionsV14trackAppOpenedSbvp",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV14trackAppOpenedSbvg",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV14trackAppOpenedSbvg",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV14trackAppOpenedSbvs",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV14trackAppOpenedSbvs",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV14trackAppOpenedSbvM",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV14trackAppOpenedSbvM",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "opensDeepLinks",
+            "printedName": "opensDeepLinks",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A7OptionsV14opensDeepLinksSbvp",
+            "mangledName": "$s12ReachloopSDK0A7OptionsV14opensDeepLinksSbvp",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV14opensDeepLinksSbvg",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV14opensDeepLinksSbvg",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV14opensDeepLinksSbvs",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV14opensDeepLinksSbvs",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV14opensDeepLinksSbvM",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV14opensDeepLinksSbvM",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "flushAt",
+            "printedName": "flushAt",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A7OptionsV7flushAtSivp",
+            "mangledName": "$s12ReachloopSDK0A7OptionsV7flushAtSivp",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV7flushAtSivg",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV7flushAtSivg",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV7flushAtSivs",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV7flushAtSivs",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV7flushAtSivM",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV7flushAtSivM",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "flushInterval",
+            "printedName": "flushInterval",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12ReachloopSDK0A7OptionsV13flushIntervalSdvp",
+            "mangledName": "$s12ReachloopSDK0A7OptionsV13flushIntervalSdvp",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV13flushIntervalSdvg",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV13flushIntervalSdvg",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV13flushIntervalSdvs",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV13flushIntervalSdvs",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12ReachloopSDK0A7OptionsV13flushIntervalSdvM",
+                "mangledName": "$s12ReachloopSDK0A7OptionsV13flushIntervalSdvM",
+                "moduleName": "ReachloopSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ReachloopOptions",
+                "printedName": "ReachloopSDK.ReachloopOptions",
+                "usr": "s:12ReachloopSDK0A7OptionsV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12ReachloopSDK0A7OptionsVACycfc",
+            "mangledName": "$s12ReachloopSDK0A7OptionsVACycfc",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:12ReachloopSDK0A7OptionsV",
+        "mangledName": "$s12ReachloopSDK0A7OptionsV",
+        "moduleName": "ReachloopSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ReachloopSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ReachloopValue",
+        "printedName": "ReachloopValue",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "string",
+            "printedName": "string",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ReachloopSDK.ReachloopValue.Type) -> (Swift.String) -> ReachloopSDK.ReachloopValue",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> ReachloopSDK.ReachloopValue",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopValue",
+                        "printedName": "ReachloopSDK.ReachloopValue",
+                        "usr": "s:12ReachloopSDK0A5ValueO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ReachloopSDK.ReachloopValue.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopValue",
+                        "printedName": "ReachloopSDK.ReachloopValue",
+                        "usr": "s:12ReachloopSDK0A5ValueO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12ReachloopSDK0A5ValueO6stringyACSScACmF",
+            "mangledName": "$s12ReachloopSDK0A5ValueO6stringyACSScACmF",
+            "moduleName": "ReachloopSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "int",
+            "printedName": "int",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ReachloopSDK.ReachloopValue.Type) -> (Swift.Int) -> ReachloopSDK.ReachloopValue",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Int) -> ReachloopSDK.ReachloopValue",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopValue",
+                        "printedName": "ReachloopSDK.ReachloopValue",
+                        "usr": "s:12ReachloopSDK0A5ValueO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ReachloopSDK.ReachloopValue.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopValue",
+                        "printedName": "ReachloopSDK.ReachloopValue",
+                        "usr": "s:12ReachloopSDK0A5ValueO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12ReachloopSDK0A5ValueO3intyACSicACmF",
+            "mangledName": "$s12ReachloopSDK0A5ValueO3intyACSicACmF",
+            "moduleName": "ReachloopSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "double",
+            "printedName": "double",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ReachloopSDK.ReachloopValue.Type) -> (Swift.Double) -> ReachloopSDK.ReachloopValue",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Double) -> ReachloopSDK.ReachloopValue",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopValue",
+                        "printedName": "ReachloopSDK.ReachloopValue",
+                        "usr": "s:12ReachloopSDK0A5ValueO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Double",
+                        "printedName": "Swift.Double",
+                        "usr": "s:Sd"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ReachloopSDK.ReachloopValue.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopValue",
+                        "printedName": "ReachloopSDK.ReachloopValue",
+                        "usr": "s:12ReachloopSDK0A5ValueO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12ReachloopSDK0A5ValueO6doubleyACSdcACmF",
+            "mangledName": "$s12ReachloopSDK0A5ValueO6doubleyACSdcACmF",
+            "moduleName": "ReachloopSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "bool",
+            "printedName": "bool",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ReachloopSDK.ReachloopValue.Type) -> (Swift.Bool) -> ReachloopSDK.ReachloopValue",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Bool) -> ReachloopSDK.ReachloopValue",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopValue",
+                        "printedName": "ReachloopSDK.ReachloopValue",
+                        "usr": "s:12ReachloopSDK0A5ValueO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ReachloopSDK.ReachloopValue.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopValue",
+                        "printedName": "ReachloopSDK.ReachloopValue",
+                        "usr": "s:12ReachloopSDK0A5ValueO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12ReachloopSDK0A5ValueO4boolyACSbcACmF",
+            "mangledName": "$s12ReachloopSDK0A5ValueO4boolyACSbcACmF",
+            "moduleName": "ReachloopSDK"
+          },
+          {
+            "kind": "Var",
+            "name": "stringList",
+            "printedName": "stringList",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(ReachloopSDK.ReachloopValue.Type) -> ([Swift.String]) -> ReachloopSDK.ReachloopValue",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "([Swift.String]) -> ReachloopSDK.ReachloopValue",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopValue",
+                        "printedName": "ReachloopSDK.ReachloopValue",
+                        "usr": "s:12ReachloopSDK0A5ValueO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.String]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "ReachloopSDK.ReachloopValue.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ReachloopValue",
+                        "printedName": "ReachloopSDK.ReachloopValue",
+                        "usr": "s:12ReachloopSDK0A5ValueO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:12ReachloopSDK0A5ValueO10stringListyACSaySSGcACmF",
+            "mangledName": "$s12ReachloopSDK0A5ValueO10stringListyACSaySSGcACmF",
+            "moduleName": "ReachloopSDK"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ReachloopValue",
+                "printedName": "ReachloopSDK.ReachloopValue",
+                "usr": "s:12ReachloopSDK0A5ValueO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ReachloopValue",
+                "printedName": "ReachloopSDK.ReachloopValue",
+                "usr": "s:12ReachloopSDK0A5ValueO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A5ValueO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s12ReachloopSDK0A5ValueO2eeoiySbAC_ACtFZ",
+            "moduleName": "ReachloopSDK",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(stringLiteral:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ReachloopValue",
+                "printedName": "ReachloopSDK.ReachloopValue",
+                "usr": "s:12ReachloopSDK0A5ValueO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12ReachloopSDK0A5ValueO13stringLiteralACSS_tcfc",
+            "mangledName": "$s12ReachloopSDK0A5ValueO13stringLiteralACSS_tcfc",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(integerLiteral:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ReachloopValue",
+                "printedName": "ReachloopSDK.ReachloopValue",
+                "usr": "s:12ReachloopSDK0A5ValueO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12ReachloopSDK0A5ValueO14integerLiteralACSi_tcfc",
+            "mangledName": "$s12ReachloopSDK0A5ValueO14integerLiteralACSi_tcfc",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(floatLiteral:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ReachloopValue",
+                "printedName": "ReachloopSDK.ReachloopValue",
+                "usr": "s:12ReachloopSDK0A5ValueO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12ReachloopSDK0A5ValueO12floatLiteralACSd_tcfc",
+            "mangledName": "$s12ReachloopSDK0A5ValueO12floatLiteralACSd_tcfc",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(booleanLiteral:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ReachloopValue",
+                "printedName": "ReachloopSDK.ReachloopValue",
+                "usr": "s:12ReachloopSDK0A5ValueO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12ReachloopSDK0A5ValueO14booleanLiteralACSb_tcfc",
+            "mangledName": "$s12ReachloopSDK0A5ValueO14booleanLiteralACSb_tcfc",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(arrayLiteral:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ReachloopValue",
+                "printedName": "ReachloopSDK.ReachloopValue",
+                "usr": "s:12ReachloopSDK0A5ValueO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12ReachloopSDK0A5ValueO12arrayLiteralACSSd_tcfc",
+            "mangledName": "$s12ReachloopSDK0A5ValueO12arrayLiteralACSSd_tcfc",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ReachloopValue",
+                "printedName": "ReachloopSDK.ReachloopValue",
+                "usr": "s:12ReachloopSDK0A5ValueO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12ReachloopSDK0A5ValueO4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s12ReachloopSDK0A5ValueO4fromACs7Decoder_p_tKcfc",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12ReachloopSDK0A5ValueO6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s12ReachloopSDK0A5ValueO6encode2toys7Encoder_p_tKF",
+            "moduleName": "ReachloopSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:12ReachloopSDK0A5ValueO",
+        "mangledName": "$s12ReachloopSDK0A5ValueO",
+        "moduleName": "ReachloopSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByStringLiteral",
+            "printedName": "ExpressibleByStringLiteral",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "StringLiteralType",
+                "printedName": "StringLiteralType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s26ExpressibleByStringLiteralP",
+            "mangledName": "$ss26ExpressibleByStringLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByStringInterpolation",
+            "printedName": "ExpressibleByStringInterpolation",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "StringInterpolation",
+                "printedName": "StringInterpolation",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DefaultStringInterpolation",
+                    "printedName": "Swift.DefaultStringInterpolation",
+                    "usr": "s:s26DefaultStringInterpolationV"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s32ExpressibleByStringInterpolationP",
+            "mangledName": "$ss32ExpressibleByStringInterpolationP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByExtendedGraphemeClusterLiteral",
+            "printedName": "ExpressibleByExtendedGraphemeClusterLiteral",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "ExtendedGraphemeClusterLiteralType",
+                "printedName": "ExtendedGraphemeClusterLiteralType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s43ExpressibleByExtendedGraphemeClusterLiteralP",
+            "mangledName": "$ss43ExpressibleByExtendedGraphemeClusterLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByUnicodeScalarLiteral",
+            "printedName": "ExpressibleByUnicodeScalarLiteral",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "UnicodeScalarLiteralType",
+                "printedName": "UnicodeScalarLiteralType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s33ExpressibleByUnicodeScalarLiteralP",
+            "mangledName": "$ss33ExpressibleByUnicodeScalarLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByIntegerLiteral",
+            "printedName": "ExpressibleByIntegerLiteral",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "IntegerLiteralType",
+                "printedName": "IntegerLiteralType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s27ExpressibleByIntegerLiteralP",
+            "mangledName": "$ss27ExpressibleByIntegerLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByFloatLiteral",
+            "printedName": "ExpressibleByFloatLiteral",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "FloatLiteralType",
+                "printedName": "FloatLiteralType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Double",
+                    "printedName": "Swift.Double",
+                    "usr": "s:Sd"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s25ExpressibleByFloatLiteralP",
+            "mangledName": "$ss25ExpressibleByFloatLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByBooleanLiteral",
+            "printedName": "ExpressibleByBooleanLiteral",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "BooleanLiteralType",
+                "printedName": "BooleanLiteralType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s27ExpressibleByBooleanLiteralP",
+            "mangledName": "$ss27ExpressibleByBooleanLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ExpressibleByArrayLiteral",
+            "printedName": "ExpressibleByArrayLiteral",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "ArrayLiteralElement",
+                "printedName": "ArrayLiteralElement",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:s25ExpressibleByArrayLiteralP",
+            "mangledName": "$ss25ExpressibleByArrayLiteralP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ReachloopSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ReachloopSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "ReachloopSDK"
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Engine.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1106,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Engine.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1151,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Engine.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1312,
+      "length": 4,
+      "value": "1000"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Engine.swift",
+      "kind": "Array",
+      "offset": 1443,
+      "length": 16,
+      "value": "[5, 15, 60, 300]"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Engine.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1571,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Engine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1916,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Engine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1963,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Engine.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2035,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Engine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2069,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Engine.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2113,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Engine.swift",
+      "kind": "Array",
+      "offset": 2159,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Engine.swift",
+      "kind": "StringLiteral",
+      "offset": 14187,
+      "length": 5,
+      "value": "\"ios\""
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Engine.swift",
+      "kind": "BooleanLiteral",
+      "offset": 18753,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Reachloop+Notifications.swift",
+      "kind": "Array",
+      "offset": 2336,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Reachloop.swift",
+      "kind": "BooleanLiteral",
+      "offset": 858,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Reachloop.swift",
+      "kind": "StringLiteral",
+      "offset": 1035,
+      "length": 21,
+      "value": "\"notification_opened\""
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Reachloop.swift",
+      "kind": "StringLiteral",
+      "offset": 1215,
+      "length": 12,
+      "value": "\"app_opened\""
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Reachloop.swift",
+      "kind": "Dictionary",
+      "offset": 4175,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Reachloop.swift",
+      "kind": "Dictionary",
+      "offset": 4773,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/ReachloopOptions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 148,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/ReachloopOptions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 241,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/ReachloopOptions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 330,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/ReachloopOptions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 393,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/ReachloopOptions.swift",
+      "kind": "StringLiteral",
+      "offset": 897,
+      "length": 27,
+      "value": "\"https:\/\/api.reachloop.org\""
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/ReachloopOptions.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1646,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/ReachloopOptions.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1913,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/ReachloopOptions.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2321,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/ReachloopOptions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2406,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/ReachloopOptions.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2531,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Store.swift",
+      "kind": "StringLiteral",
+      "offset": 470,
+      "length": 10,
+      "value": "\"event_id\""
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Store.swift",
+      "kind": "StringLiteral",
+      "offset": 549,
+      "length": 13,
+      "value": "\"occurred_at\""
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Validation.swift",
+      "kind": "IntegerLiteral",
+      "offset": 290,
+      "length": 2,
+      "value": "50"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Validation.swift",
+      "kind": "IntegerLiteral",
+      "offset": 332,
+      "length": 2,
+      "value": "50"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Validation.swift",
+      "kind": "IntegerLiteral",
+      "offset": 366,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Validation.swift",
+      "kind": "IntegerLiteral",
+      "offset": 370,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/arthuraghekyan\/Desktop\/Reachloop\/iOS\/Sources\/Reachloop\/Validation.swift",
+      "kind": "IntegerLiteral",
+      "offset": 408,
+      "length": 3,
+      "value": "256"
+    }
+  ]
+}
